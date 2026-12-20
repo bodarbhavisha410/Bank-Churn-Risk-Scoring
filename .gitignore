@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.DS_Store
+
+# Private or large datasets
+data/raw/
+data/processed/
+
+# Generated model artifacts
+models/*.joblib
+
+# Local reports
+reports/*.csv
